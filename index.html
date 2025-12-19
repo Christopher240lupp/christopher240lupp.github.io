@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <title>LOOPS CONNECTS LLC</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #0f1220;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        a {
+            color: #4fd1c5;
+            text-decoration: none;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(15, 18, 32, 0.9);
+            z-index: 1000;
+            border-bottom: 1px solid #2a2f4a;
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav li {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        section {
+            padding: 110px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        h1, h2, h3 {
+            margin-bottom: 15px;
+        }
+
+        .subtitle {
+            color: #cbd5e1;
+            max-width: 700px;
+        }
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .stripes {
+            display: flex;
+            gap: 8px;
+            margin: 25px 0;
+        }
+
+        .stripe {
+            height: 4px;
+            width: 50px;
+            background: linear-gradient(135deg, #4fd1c5, #667eea);
+            clip-path: polygon(0 0, 100% 0, 90% 100%, 0% 100%);
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: #161a35;
+            padding: 25px;
+            border: 1px solid #2a2f4a;
+            clip-path: polygon(0 0, 95% 0, 100% 10%, 100% 100%, 5% 100%, 0 90%);
+        }
+
+        .full-screen {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            width: 100%;
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            background: #0f1220;
+            border: 1px solid #2a2f4a;
+            color: #ffffff;
+        }
+
+        form button {
+            background: linear-gradient(135deg, #4fd1c5, #667eea);
+            border: none;
+            padding: 12px;
+            color: #0f1220;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #0b0e1a;
+            padding: 40px 20px;
+            text-align: center;
+            font-size: 14px;
+            color: #9ca3af;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <div><strong>LOOPS CONNECTS LLC</strong></div>
+        <ul>
+
+            <li><a href="#services">Services</a></li>
+
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <h1>LOOPS CONNECTS LLC</h1>
+    <div class="stripes">
+        <div class="stripe"></div>
+        <div class="stripe"></div>
+        <div class="stripe"></div>
+        <div class="stripe"></div>
+        <div class="stripe"></div>
+    </div>
+    <p class="subtitle">
+        We help businesses align advertising, marketing, and operational strategy into a single working system.
+        LOOPS CONNECTS LLC focuses on measurable growth, clear processes, and management decisions that scale,
+        not just campaigns that look good on paper.
+    </p>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>Who We Are & How We Think</h2>
+    <p>
+        LOOPS CONNECTS LLC is a U.S.-based consulting and services company working at the intersection of marketing,
+        advertising, and business management. We don’t operate in silos — we connect promotion, administration,
+        and execution into repeatable systems. Our approach is built around understanding how decisions impact
+        revenue, internal workload, and long-term stability.
+    </p>
+    <p>
+        We work with growing companies that need structure, clarity, and coordination across teams and vendors.
+        Instead of generic advice, we analyze real workflows, customer journeys, and operational gaps.
+    </p>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+    <h2>What We Actually Do</h2>
+    <div class="grid-3">
+        <div class="card">
+            <h3>Advertising & Marketing Operations</h3>
+            <p>
+                We design and manage advertising and marketing activities with a focus on consistency and ROI.
+                This includes campaign structure, messaging alignment, and performance analysis.
+                The goal is not traffic alone, but predictable customer acquisition.
+            </p>
+        </div>
+        <div class="card">
+            <h3>Business Management Consulting</h3>
+            <p>
+                We help leadership teams organize decision-making, priorities, and reporting.
+                Our consulting focuses on operational clarity, responsibility mapping, and scalable management models.
+                This allows businesses to grow without internal chaos.
+            </p>
+        </div>
+        <div class="card">
+            <h3>Administrative & Support Services</h3>
+            <p>
+                We support administrative processes that often slow companies down.
+                This includes coordination, documentation flows, and internal support systems.
+                Efficient administration frees leadership to focus on strategy and growth.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ADVANTAGES -->
+<section id="advantages">
+    <h2>Why Companies Choose LOOPS CONNECTS</h2>
+    <div class="grid-3">
+        <div class="card">
+            <h3>System Thinking</h3>
+            <p>
+                We see businesses as connected systems, not isolated departments.
+                Every recommendation considers marketing, management, and operations together.
+            </p>
+        </div>
+        <div class="card">
+            <h3>Practical Execution</h3>
+            <p>
+                Our work is grounded in implementation, not theory.
+                We focus on actions that teams can realistically apply and maintain.
+            </p>
+        </div>
+        <div class="card">
+            <h3>Long-Term Orientation</h3>
+            <p>
+                We build solutions designed to last beyond short-term campaigns.
+                Sustainable growth and clarity are always the priority.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+    <h2>How We Work: Our Process</h2>
+    <div class="grid-3">
+        <div class="card">
+            <h3>1. Analysis & Alignment</h3>
+            <p>
+                We analyze your current marketing, management, and administrative structure.
+                Key gaps, inefficiencies, and risks are identified early.
+            </p>
+        </div>
+        <div class="card">
+            <h3>2. Strategy & Structure</h3>
+            <p>
+                We define a clear plan with priorities, roles, and workflows.
+                Each step is aligned with business goals and available resources.
+            </p>
+        </div>
+        <div class="card">
+            <h3>3. Implementation & Support</h3>
+            <p>
+                We support execution and adjustment as systems are put into place.
+                Continuous refinement ensures stable and measurable results.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="full-screen">
+    <div class="contact-wrapper">
+        <div>
+            <h2>Let’s Connect</h2>
+            <p>
+                If you’re looking for a structured, business-focused approach to marketing,
+                management, and support services — we’re ready to talk.
+                Reach out and start a conversation that leads to clarity and growth.
+            </p>
+            <p>
+                <strong>Email:</strong> team@loopsconnects.team<br>
+                <strong>Address:</strong> 10233 Florinda Dr, Saint Louis, MO 63123, USA
+            </p>
+        </div>
+
+        <form>
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Your Email">
+            <textarea rows="4" placeholder="Briefly describe your request"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2025 LOOPS CONNECTS LLC. All rights reserved. <br>
+    Advertising • Marketing • Business Management Consulting • Administrative Support
+</footer>
+
+</body>
+</html>
